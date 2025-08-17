@@ -1,0 +1,113 @@
+ @import url(https://fonts.googleapis.com/css?family=Open+Sans); 
+
+ * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "poppins", sans-serif;
+ }
+  body {
+    background-color: #f4e4ba;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+ }
+
+ .wrapper {
+    width: 370px;
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 30px;
+ }
+ .wrapper header {
+    text-align: center;
+    font-weight: 500;
+    font-size: 32px;
+ }
+
+ .wrapper form {
+    padding: 40px 0 20px 0;
+ }
+ form :where(input, select, button) {
+    width: 100%;
+    outline: none;
+    border: none;
+    border-radius: 5px;
+ }
+
+ form input {
+    height: 50px;
+    font-size: 17px;
+    padding: 0 15px;
+    border: 1px solid #999;
+    margin-top: 5px;
+
+ }
+ form input:focus {
+    padding: 0 14px;
+    border-radius: 2px solid #675AFE;
+ }
+
+ .drop-list {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 20px;
+   
+ }
+ .drop-list .select-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 45px;
+    width: 115px;
+    border: 1px solid #999;
+
+ }
+
+ .select-box select {
+    width: auto;
+    font-size: 16px;
+    margin: 0 -5px 0 5px;
+
+ }
+
+.select-box select::-webkit-scrollbar {
+   width: 8px;
+}
+.select-box select::-webkit-scrollbar-track {
+   background-color: #fff;
+}
+.select-box select::-webkit-scrollbar-thumb {
+   background-color: #888;
+   border-radius: 8px;
+   border-right: 2px solid #fff;
+}
+
+ .select-box img {
+    max-width: 25px;
+
+ }  
+
+ .drop-list .icon {
+    margin-top: 17px;
+    font-size: 22px;
+    cursor: pointer;
+ }
+
+ form .exchange-rate {
+    margin: 20px 0 30px;
+    font-size: 17px;
+
+ }
+
+ form button {
+    background-color: #AF4D98;
+    height: 52px;
+    color: #fff;
+    font-size: 17px;
+    cursor: pointer;
+ }
+
+
